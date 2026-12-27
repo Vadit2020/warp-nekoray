@@ -1,0 +1,8 @@
+[submodule "third_party/wireguard-go-awg2-lx"]
+	path = third_party/wireguard-go-awg2-lx
+	url = https://github.com/Leadaxe/wireguard-go-awg2-lx.git
+	branch = lx
+[submodule "third_party/utls-lx"]
+	path = third_party/utls-lx
+	url = https://github.com/Leadaxe/utls-lx.git
+	branch = lx
